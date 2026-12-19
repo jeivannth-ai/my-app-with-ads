@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My First Website</title>
+
+  <!--
+    GOOGLE ADSENSE HEAD SCRIPT:
+    Once you have your AdSense code, paste your <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+    right here inside <head>.
+  -->
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f6f9;
+      color: #222;
+    }
+
+    header {
+      background-color: #1e293b;
+      color: #ffffff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #334155;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+
+    .ad-box {
+      background-color: #e2e8f0;
+      border: 2px dashed #94a3b8;
+      border-radius: 8px;
+      padding: 18px;
+      margin: 20px 0;
+      text-align: center;
+      color: #475569;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+
+    button {
+      background-color: #2563eb;
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 12px;
+    }
+
+    button:hover {
+      background-color: #1d4ed8;
+    }
+
+    #click-message {
+      margin-top: 14px;
+      font-weight: bold;
+      color: #0f766e;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #64748b;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My First Website</h1>
+    <p>Welcome to my site!</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#ads">Ads</a>
+  </nav>
+
+  <div class="container">
+
+    <!-- TOP AD SLOT -->
+    <div id="ads" class="ad-box">
+      <p><strong>Ad Space (Top Banner)</strong></p>
+      <p>Paste your AdSense &lt;ins class="adsbygoogle"&gt; ad unit code here.</p>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="card" id="home">
+      <h2>Hello and Welcome!</h2>
+      <p>
+        This is my first webpage built with raw HTML and CSS. Click the button below to test an interactive message.
+      </p>
+      <button id="demo-btn" type="button">Click Me</button>
+      <p id="click-message"></p>
+    </main>
+
+    <section class="card" id="about">
+      <h2>About This Site</h2>
+      <p>
+        I am building this page step by step and preparing spots for ads. Remember that ad networks like Google AdSense usually require an approved account, original content, and a live site before ads show up.
+      </p>
+    </section>
+
+    <!-- BOTTOM AD SLOT -->
+    <div class="ad-box">
+      <p><strong>Ad Space (Bottom Banner)</strong></p>
+      <p>Paste another AdSense ad unit code here if you want a second ad spot.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 My First Website</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById("demo-btn");
+    const msg = document.getElementById("click-message");
+    let count = 0;
+
+    btn.addEventListener("click", () => {
+      count += 1;
+      msg.textContent = `You clicked this ${count} time${count === 1 ? "" : "s"}!`;
+    });
+  </script>
+
+</body>
+</html>
